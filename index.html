@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>C’mon Kid, This Ur Dream ✦</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f48fb1;--ink:#111;--pink:#ee6f9f;--hot:#111;--org:#c8e86a;--yel:#c8e86a;--blue:#111;--sky:#fff3f8;--sh:#111;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#3b1328;--ink:#fff1e0;--sh:#c9ec6b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#3b1328;--ink:#fff1e0;--sh:#c9ec6b;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 'DM Sans',system-ui,sans-serif;min-height:100vh}
+h1,h2,h3,.f{font-family:'Instrument Serif',Georgia,serif;font-weight:400;margin:.2em 0}h2{font-size:2.1rem;font-style:italic}h3{font-size:1.6rem;font-style:italic}.mega{font:italic clamp(3.2rem,13vw,7.5rem)/.9 'Instrument Serif',Georgia,serif;background:#f9b0c8;color:#111;border:3px solid #111;border-radius:36px;padding:18px 24px;margin-bottom:16px;box-shadow:5px 5px 0 var(--sh)}.mega span{display:inline-block;background:#c9ec6b;font:700 1rem 'DM Sans',sans-serif;border:2px solid #111;border-radius:99px;padding:3px 14px;transform:rotate(-6deg);vertical-align:top}.mq{overflow:hidden;background:#c9ec6b;color:#111;border-bottom:3px solid #111;font-weight:700;white-space:nowrap}.mq div{display:inline-block;padding:6px 0;animation:mq 30s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+header{display:flex;align-items:center;gap:12px;padding:12px 16px;flex-wrap:wrap;position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:#fff3f8;color:#111;border-bottom:3px solid #111}
+header svg{width:64px;height:64px;animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+header h1{font-size:clamp(1.3rem,4.5vw,2.2rem);font-style:italic;line-height:1}
+header small{display:block;font-family:'DM Sans';font-weight:700}
+nav{display:flex;gap:6px;overflow-x:auto;margin-left:auto;max-width:100%;padding:4px}
+nav button{white-space:nowrap}
+main{max-width:1100px;margin:0 auto;padding:16px 14px 110px}
+.card{background:#fff;color:#2a1a3a;border:3px solid #2a1a3a;border-radius:22px;padding:14px;box-shadow:5px 5px 0 var(--sh);margin-bottom:16px;position:relative}
+.card h2,.card h3{margin-top:0}
+.c1{background:#f9b8cf}.c2{background:#d2ee77}.c3{background:#fff0f5}.c4{background:#fbd0df}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;align-items:start}
+.g .card{margin:0}
+.btn{font:700 .9rem 'DM Sans',sans-serif;background:var(--yel);color:#2a1a3a;border:3px solid #2a1a3a;border-radius:99px;padding:7px 14px;cursor:pointer;box-shadow:3px 3px 0 #2a1a3a}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #2a1a3a}
+.btn.on{background:var(--hot);color:#fff}.btn.sm{padding:3px 10px;font-size:.8rem}.btn.bad{background:#ff6b6b}.btn.ghost{background:#fff}
+nav .btn{background:#fff}nav .btn.on{background:var(--hot);color:#fff}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0}.row>b{flex:1}
+.chips{display:flex;gap:5px;flex-wrap:wrap}
+.chip{background:#fff;border:2px solid #2a1a3a;border-radius:99px;padding:1px 9px;font-size:.75rem;font-weight:700;white-space:nowrap}
+.p0{background:#bcd6ff}.p1{background:#fff48a}.p2{background:#ffc78a}.p3{background:#ff6b8b;color:#fff}
+.bar{height:14px;border:2px solid #2a1a3a;border-radius:99px;background:#fff;overflow:hidden;margin:6px 0 2px}
+.bar i{display:block;height:100%;background:repeating-linear-gradient(45deg,var(--hot),var(--hot) 8px,var(--org) 8px,var(--org) 16px)}
+input,select,textarea{font:inherit;background:#fff;color:#2a1a3a;border:2px solid #2a1a3a;border-radius:12px;padding:6px 10px;max-width:100%}
+label{display:block;font-weight:700;font-size:.85rem;margin:8px 0}label input,label select,label textarea{width:100%;display:block;margin-top:3px}
+.sub{display:flex;gap:8px;align-items:center;font-weight:400;margin:3px 0}.sub input{width:auto}
+.done{opacity:.65}.done b{text-decoration:line-through}
+.hero{font-size:1.1rem;font-weight:700;background:var(--yel);color:#2a1a3a;border:3px solid #2a1a3a;border-radius:22px;padding:12px 16px;transform:rotate(-1deg);margin-bottom:16px;box-shadow:5px 5px 0 var(--sh)}
+.warn{background:#ffd1d1;color:#2a1a3a;border:3px dashed #d33;border-radius:16px;padding:8px 12px;margin-bottom:14px;font-weight:700}
+.sticker{position:absolute;top:-14px;right:-8px;background:var(--hot);color:#fff;font:700 .8rem 'DM Sans';padding:3px 10px;border-radius:99px;border:3px solid #2a1a3a;transform:rotate(6deg)}
+.tape::before{content:"";position:absolute;top:-12px;left:35%;width:70px;height:22px;background:rgba(255,233,77,.8);transform:rotate(-4deg);border:1px dashed #2a1a3a}
+.big{font:italic clamp(3.5rem,14vw,6rem) 'Instrument Serif',Georgia,serif;text-align:center;color:var(--blue);text-shadow:4px 4px 0 var(--yel)}
+.tr{display:flex;gap:8px;align-items:center;padding:4px 0;border-bottom:1px dotted #2a1a3a}.tr>span:first-child{flex:1}
+.mg{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;min-width:540px}
+.cell{background:#fff;color:#2a1a3a;border:2px solid #2a1a3a;border-radius:10px;min-height:84px;padding:3px;cursor:pointer;overflow:hidden;font-size:.75rem}
+.cell.today{background:var(--yel)}.cell.off{opacity:.45}
+.ev{display:block;border-radius:6px;padding:0 4px;margin:2px 0;font-size:.7rem;font-weight:700;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border:1px solid #2a1a3a}
+.work{background:#d7f27a}.personal{background:#fbc9dc}.dl{background:#fff}
+.wrap{overflow-x:auto}
+#modal{position:fixed;inset:0;background:rgba(42,26,58,.6);display:none;align-items:center;justify-content:center;padding:14px;z-index:20}
+#modal.show{display:flex}.pop{width:100%;max-width:440px;max-height:90vh;overflow:auto;margin:0}
+#fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:10;font-size:1rem;padding:10px 18px;background:var(--hot);color:#fff}
+.days{display:flex;gap:6px;align-items:flex-end;height:90px}.days div{flex:1;text-align:center;font-size:.7rem}.days i{display:block;background:var(--org);border:2px solid #2a1a3a;border-radius:6px 6px 0 0;min-height:3px}
+.hc{transform:rotate(var(--r))}.hc img{width:100%;border-radius:12px;border:2px solid #2a1a3a;margin-top:6px}
+a{color:var(--blue);font-weight:700}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="sun" viewBox="-60 -60 120 120"><g id="rays"></g><circle r="31" fill="#ffb347" stroke="#e8801a" stroke-width="2"/><ellipse cx="-11" cy="-6" rx="5" ry="3" fill="#1d3b6e"/><ellipse cx="11" cy="-6" rx="5" ry="3" fill="#1d3b6e"/><path d="M-17-9l-4-3M17-9l4-3" stroke="#1d3b6e" stroke-width="2" stroke-linecap="round"/><circle cx="-16" cy="6" r="5" fill="#ff6b8b" opacity=".7"/><circle cx="16" cy="6" r="5" fill="#ff6b8b" opacity=".7"/><path d="M-7 14q7 6 14 0q-7-3-14 0z" fill="#e8353f"/></symbol></defs></svg>
+<header><div><h1>C’mon Kid, This Ur Dream ✦</h1><small>My PhD. My projects. My life.</small></div><nav id="nav"></nav></header><div class="mq"><div>✦ C’mon Kid, This Ur Dream ✦ My PhD. My projects. My life. ✦ C’mon Kid, This Ur Dream ✦ My PhD. My projects. My life. ✦ C’mon Kid, This Ur Dream ✦ My PhD. My projects. My life. ✦ C’mon Kid, This Ur Dream ✦ My PhD. My projects. My life. ✦ C’mon Kid, This Ur Dream ✦ My PhD. My projects. My life. ✦ C’mon Kid, This Ur Dream ✦ My PhD. My projects. My life. ✦ C’mon Kid, This Ur Dream ✦ My PhD. My projects. My life. ✦ C’mon Kid, This Ur Dream ✦ My PhD. My projects. My life. </div></div>
+<main id="app"></main>
+<button class="btn" id="fab" onclick="quick()">＋ Quick add</button>
+<div id="modal"></div>
+<script>
+const $=s=>document.querySelector(s),K='sunshine-club-v1';
+document.getElementById('rays').innerHTML=[...Array(14).keys()].map(i=>`<path transform="rotate(${i*360/14})" d="M0-34q8-6 0-12q-8-6 0-12" fill="none" stroke="#ff9f1c" stroke-width="6" stroke-linecap="round"/>`).join('');
+const P=['Low','Medium','High','Urgent'],ST=['Not Started','In Progress','Completed'],CAT=['Research','Experiments','Paper Reading','Assignments','Publications','Meetings'],
+HC=['Creative Projects','Cyberdeck & Electronics','Books & Reading','Chinese Learning','Music & Movies','Photography','Exploring Places','Personal Goals'],
+HE=['🎨','🔧','📚','🀄','🎧','📷','🗺️','🌟'],MSG=['Tiny steps still count 🌼','You showed up — that’s the win ☀️','Rest is productive too 💛','One small thing is enough right now','Be proud of progress, not perfection 🧡','Your brain is doing its best. So are you 💖','A messy start beats a perfect plan','Fresh day, fresh page ✨'];
+let S={tasks:[],hobbies:[],events:[],papers:[],journal:[],notes:[],daily:{},pins:[]},view=(location.hash||'#home').slice(1),F={q:'',cat:'',st:'',pri:''},HF='',cal={m:'month',d:null,f:''};
+try{const r=localStorage.getItem(K);if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const uid=()=>Math.random().toString(36).slice(2,9),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ymd=d=>{const z=new Date(d);return z.getFullYear()+'-'+String(z.getMonth()+1).padStart(2,'0')+'-'+String(z.getDate()).padStart(2,'0')},TD=()=>ymd(new Date());
+const days=a=>Math.round((new Date(a+'T00:00')-new Date(TD()+'T00:00'))/864e5),cd=d=>{if(!d)return'';const n=days(d);return n<0?-n+'d overdue':n===0?'due today!':n+'d left'};
+const addD=(d,n)=>{const x=new Date(d+'T00:00');x.setDate(x.getDate()+n);return ymd(x)},mon=d=>addD(d,-((new Date(d+'T00:00').getDay()+6)%7)),week=d=>[...Array(7).keys()].map(i=>addD(mon(d),i));
+const safe=u=>/^https?:\/\//i.test(u||'')?esc(u):'#',doi=d=>/^10\./.test(d)?'https://doi.org/'+d:d;
+const pr=t=>P.indexOf(t.pri),pct=t=>t.status==='Completed'?100:(t.subs||[]).length?Math.round(t.subs.filter(s=>s.d).length/t.subs.length*100):+t.prog||0,gt=id=>S.tasks.find(x=>x.id===id);
+const stamp=t=>{t.status==='Completed'?t.doneOn=t.doneOn||TD():delete t.doneOn};
+if(!S.tasks.length&&!S.hobbies.length&&!S.events.length){S.tasks.push({id:uid(),title:'Welcome! Try ticking my steps',desc:'Delete me when ready.',cat:'Research',pri:'Medium',status:'In Progress',start:TD(),due:addD(TD(),3),est:25,prog:0,subs:[{t:'Open Sunshine Club',d:true},{t:'Add your first real task',d:false}]});S.hobbies.push({id:uid(),cat:HC[3],title:'Learn 5 new characters',note:'No deadline, just vibes',status:'Idea'});save()}
+/* modal */
+function close(){$('#modal').className=''}
+function modal(title,fields,v,ok,del){const m=$('#modal');m.innerHTML=`<form class="card pop" onsubmit="return false"><h3>${title}</h3>${fields.map(([k,l,t,o])=>{const x=v[k]??'';return `<label>${l}`+(t==='select'?`<select name="${k}">${o.map(y=>`<option ${y==x?'selected':''}>${y}</option>`).join('')}</select>`:t==='area'?`<textarea name="${k}" rows="3">${esc(x)}</textarea>`:`<input name="${k}" type="${t}" value="${esc(x)}" ${t==='range'?'min=0 max=100':''}>`)+'</label>'}).join('')}<div class="row"><button class="btn" id="mok">Save ✓</button>${del?'<button class="btn bad" id="mdel">Delete</button>':''}<button class="btn ghost" id="mx">Cancel</button></div></form>`;m.className='show';const f=m.firstChild;
+$('#mok').onclick=()=>{const o={};new FormData(f).forEach((x,k)=>o[k]=x);if('title'in o&&!o.title.trim()){f.elements.title.focus();return}ok(o);close();render()};$('#mx').onclick=close;if(del)$('#mdel').onclick=()=>{del();close();render()}}
+$('#modal').onclick=e=>{if(e.target.id==='modal')close()};
+/* tasks */
+function taskForm(id,pre={}){const t=id?gt(id):{cat:'Research',pri:'Medium',status:'Not Started',start:TD(),est:25,prog:0,...pre};
+modal(id?'Edit task':'New task',[['title','Title','text'],['desc','Description','area'],['cat','Category','select',CAT],['start','Start date','date'],['due','Deadline','date'],['pri','Priority','select',P],['status','Status','select',ST],['est','Estimated minutes','number'],['prog','Progress % (used when no subtasks)','range']],t,o=>{if(id){Object.assign(t,o);stamp(t)}else{const n={id:uid(),subs:[],...t,...o};stamp(n);S.tasks.push(n)}save()},id&&(()=>{S.tasks=S.tasks.filter(x=>x.id!==id);save()}))}
+function quick(){modal('Quick add ⚡',[['title','What needs doing?','text'],['cat','Category','select',CAT],['due','Deadline (optional)','date'],['pri','Priority','select',P]],{cat:'Research',pri:'Medium'},o=>{S.tasks.push({id:uid(),subs:[],status:'Not Started',start:TD(),est:25,prog:0,...o});save()})}
+function tog(id,i){const t=gt(id),s=t.subs;s[i].d=!s[i].d;const d=s.filter(x=>x.d).length;if(d===s.length)t.status='Completed';else if(t.status==='Completed'||(d&&t.status==='Not Started'))t.status='In Progress';stamp(t);save();render()}
+function addSub(id){const e=$('#ns'+id);if(!e.value.trim())return;const t=gt(id);(t.subs=t.subs||[]).push({t:e.value.trim(),d:false});save();render()}
+function done(id){const t=gt(id);t.status=t.status==='Completed'?'In Progress':'Completed';stamp(t);save();render()}
+function pin(id){S.pins=S.pins.includes(id)?S.pins.filter(x=>x!==id):[...S.pins,id].slice(-3);save();render()}
+const tcard=t=>`<div class="card ${t.status==='Completed'?'done':''}"><div class="row"><b>${esc(t.title)}</b><span class="chip p${pr(t)}">${t.pri}</span></div>${t.desc?`<div>${esc(t.desc)}</div>`:''}<div class="chips"><span class="chip c1">${t.cat}</span><span class="chip c3">${t.status}</span>${t.due?`<span class="chip c4">📅 ${t.due} · ${cd(t.due)}</span>`:''}${t.start?`<span class="chip">▶ ${t.start}</span>`:''}${t.est?`<span class="chip">⏱ ${t.est}m</span>`:''}</div><div class="bar"><i style="width:${pct(t)}%"></i></div><small><b>${pct(t)}%</b></small>${(t.subs||[]).map((s,i)=>`<label class="sub"><input type="checkbox" ${s.d?'checked':''} onchange="tog('${t.id}',${i})">${esc(s.t)}</label>`).join('')}<div class="row"><input id="ns${t.id}" placeholder="add a small step…" style="flex:1;min-width:120px" onkeydown="if(event.key==='Enter')addSub('${t.id}')"><button class="btn sm" onclick="addSub('${t.id}')">＋</button><button class="btn sm" onclick="pin('${t.id}')">${S.pins.includes(t.id)?'★':'☆'}</button><button class="btn sm" onclick="taskForm('${t.id}')">Edit</button></div></div>`;
+const score=t=>pr(t)*1000-(t.due?days(t.due):500);
+function top3(){const a=S.tasks.filter(x=>x.status!=='Completed'),p=S.pins.map(gt).filter(x=>x&&x.status!=='Completed'),r=a.filter(x=>!p.includes(x)).sort((x,y)=>score(y)-score(x));return[...p,...r].slice(0,3)}
+/* views */
+function home(){const t=TD(),act=S.tasks.filter(x=>x.status!=='Completed'),up=act.filter(x=>x.due).sort((a,b)=>a.due>b.due?1:-1).slice(0,6),ev=S.events.filter(e=>e.date===t).sort((a,b)=>(a.time||'')>(b.time||'')?1:-1),dn=S.tasks.filter(x=>x.status==='Completed').sort((a,b)=>(b.doneOn||'')>(a.doneOn||'')?1:-1).slice(0,5),w=week(t),wd=S.tasks.filter(x=>x.doneOn&&w.includes(x.doneOn)).length,wo=act.filter(x=>x.due&&w.includes(x.due)).length,wp=wd+wo?Math.round(wd/(wd+wo)*100):0,mins=w.reduce((a,d)=>a+((S.daily[d]||{}).min||0),0),nx=up[0];
+const rem=[...act.filter(x=>x.due&&days(x.due)<=1).map(x=>`⏰ “${esc(x.title)}” — ${cd(x.due)}`),...S.events.filter(e=>(e.remind==='Same day'&&days(e.date)===0)||(e.remind==='1 day before'&&days(e.date)===1)).map(e=>`🔔 ${esc(e.title)} — ${days(e.date)?'tomorrow':'today'}`)];
+return `<div class="mega">C’mon <i>Kid</i> <span>this ur dream ✦</span></div><div class="hero">${MSG[new Date().getDate()%MSG.length]}</div>${rem.length?`<div class="warn">${rem.join('<br>')}</div>`:''}
+<div class="g"><div class="card c2"><span class="sticker">TOP 3</span><h2>Today’s top 3 ⭐</h2>${top3().map(x=>`<div class="tr"><span><b>${esc(x.title)}</b><br><small>${x.cat}${x.due?' · '+cd(x.due):''}</small></span><button class="btn sm" onclick="done('${x.id}')">✓</button></div>`).join('')||'<p>Nothing on your plate. Enjoy the sunshine ☀️</p>'}<small>Star ☆ a task in Work to pin it here.</small></div>
+<div class="card c3"><h2>Countdown ⏳</h2>${nx?`<div class="big">${Math.max(days(nx.due),0)}</div><p style="text-align:center"><b>days until ${esc(nx.title)}</b></p>`:'<p>No deadlines yet.</p>'}</div>
+<div class="card c1"><h2>Upcoming deadlines 📅</h2>${up.map(x=>`<div class="tr"><span>${esc(x.title)}</span><span class="chip">${x.due} · ${cd(x.due)}</span></div>`).join('')||'<p>None! 🎉</p>'}</div>
+<div class="card c4"><h2>Today’s events 🗓️</h2>${ev.map(e=>`<div class="tr"><span>${e.time||'all day'} — ${esc(e.title)}</span><span class="chip ${e.kind}">${e.kind}</span></div>`).join('')||'<p>Free as a bird 🕊️</p>'}</div>
+<div class="card"><h2>Weekly progress 🌈</h2><div class="bar"><i style="width:${wp}%"></i></div><p><b>${wd}</b> done · <b>${wo}</b> due this week · <b>${mins}</b> focus min</p></div>
+<div class="card"><h2>Completed ✅</h2>${dn.map(x=>`<div class="tr"><span>${esc(x.title)}</span><span class="chip">${x.doneOn||''}</span></div>`).join('')||'<p>Your first win is coming 💛</p>'}</div></div>
+<div class="card c2" style="margin-top:16px"><h3>Backup 💾</h3><div class="row"><button class="btn sm" onclick="exp()">Export</button><button class="btn sm" onclick="imp()">Import from box</button><input type="file" accept=".json" onchange="impF(this)"></div><textarea id="dat" rows="3" style="width:100%" placeholder="Export puts your data here (copy it somewhere safe). To import, paste data here or choose a file."></textarea></div>`}
+function exp(){const e=$('#dat');e.value=JSON.stringify(S);e.select();try{navigator.clipboard.writeText(e.value)}catch(x){}}
+function load(s){try{S=Object.assign({tasks:[],hobbies:[],events:[],papers:[],journal:[],notes:[],daily:{},pins:[]},JSON.parse(s));save();render()}catch(e){alert('That doesn’t look like Sunshine Club data.')}}
+function imp(){load($('#dat').value)}function impF(i){const f=i.files[0];if(f){const r=new FileReader();r.onload=()=>load(r.result);r.readAsText(f)}}
+function work(){const t=TD(),d=S.daily[t]||{},l7=week(t);const mx=Math.max(60,...l7.map(x=>(S.daily[x]||{}).min||0));
+return `<h2>MY PHD — WORK 🎓</h2><div class="card c3"><div class="row"><input id="fq" placeholder="🔍 search" value="${esc(F.q)}" oninput="F.q=this.value;wl()"><select onchange="F.cat=this.value;wl()"><option value="">All categories</option>${CAT.map(c=>`<option ${F.cat==c?'selected':''}>${c}</option>`).join('')}</select><select onchange="F.st=this.value;wl()"><option value="">Any status</option>${ST.map(c=>`<option ${F.st==c?'selected':''}>${c}</option>`).join('')}</select><select onchange="F.pri=this.value;wl()"><option value="">Any priority</option>${P.map(c=>`<option ${F.pri==c?'selected':''}>${c}</option>`).join('')}</select><button class="btn" onclick="taskForm()">＋ New task</button></div></div><div class="g" id="wl">${wl(1)}</div>
+<div class="g" style="margin-top:16px"><div class="card c1"><h3>📄 Papers &amp; notes</h3><button class="btn sm" onclick="paperForm()">＋ Add paper</button>${S.papers.map(p=>`<div class="tr"><span><b>${esc(p.title)}</b><br>${p.doi?`<a href="${safe(doi(p.doi))}" target="_blank" rel="noopener">${esc(p.doi)}</a><br>`:''}<small>${esc(p.notes)}</small></span><button class="btn sm" onclick="paperForm('${p.id}')">Edit</button></div>`).join('')}</div>
+<div class="card c2"><h3>📈 Daily work tracker</h3><div class="row"><input id="dm" type="number" placeholder="minutes" value="${d.min||''}" style="width:100px"><input id="dn" placeholder="what did I do today?" value="${esc(d.note)}" style="flex:1"><button class="btn sm" onclick="logDay()">Save</button></div><div class="days">${l7.map(x=>`<div><i style="height:${Math.round(((S.daily[x]||{}).min||0)/mx*60)}px"></i>${new Date(x+'T00:00').toLocaleDateString('en',{weekday:'narrow'})}</div>`).join('')}</div><small>Focus sessions add minutes automatically.</small></div></div>`}
+function wl(r){const q=F.q.toLowerCase(),a=S.tasks.filter(x=>(!q||(x.title+x.desc).toLowerCase().includes(q))&&(!F.cat||x.cat==F.cat)&&(!F.st||x.status==F.st)&&(!F.pri||x.pri==F.pri)).sort((a,b)=>(a.status==='Completed')-(b.status==='Completed')||score(b)-score(a)),h=a.map(tcard).join('')||'<p>No tasks match. 🌤️</p>';if(r)return h;$('#wl').innerHTML=h}
+function paperForm(id){const p=id?S.papers.find(x=>x.id===id):{};modal('Paper',[['title','Paper title','text'],['doi','DOI or link','text'],['notes','Research notes','area']],p,o=>{id?Object.assign(p,o):S.papers.push({id:uid(),...o});save()},id&&(()=>{S.papers=S.papers.filter(x=>x.id!==id);save()}))}
+function logDay(){const t=TD(),d=S.daily[t]=S.daily[t]||{};d.min=+$('#dm').value||0;d.note=$('#dn').value;save();render()}
+function life(){const a=S.hobbies.filter(h=>!HF||h.cat===HF);return `<h2>MY LIFE — HOBBIES 🌻</h2><div class="card c2"><div class="chips"><button class="btn sm ${HF?'':'on'}" onclick="HF='';render()">All</button>${HC.map((c,i)=>`<button class="btn sm ${HF==c?'on':''}" onclick="HF='${c}';render()">${HE[i]} ${c}</button>`).join('')}</div><div class="row"><button class="btn" onclick="hobForm()">＋ Add idea / activity</button><small>No deadlines. Just fun.</small></div></div><div class="g">${a.map((h,i)=>`<div class="card tape hc ${['c1','c2','c3','c4'][i%4]}" style="--r:${[-1.5,1,-.6,1.8][i%4]}deg"><div class="row"><b>${HE[HC.indexOf(h.cat)]||'✨'} ${esc(h.title)}</b><span class="chip">${h.status}</span></div><small>${h.cat}</small><div>${esc(h.note)}</div>${h.link?`<a href="${safe(h.link)}" target="_blank" rel="noopener">🔗 link</a>`:''}${/^https?:/.test(h.img||'')?`<img src="${esc(h.img)}" alt="" onerror="this.remove()">`:''}<div class="row"><button class="btn sm" onclick="hobForm('${h.id}')">Edit</button></div></div>`).join('')||'<p>Add your first spark ✨</p>'}</div>`}
+function hobForm(id){const h=id?S.hobbies.find(x=>x.id===id):{cat:HF||HC[0],status:'Idea'};modal(id?'Edit':'New hobby item',[['title','Title','text'],['cat','Category','select',HC],['status','Status','select',['Idea','Doing','Done','Ongoing']],['note','Notes / ideas','area'],['link','Website link','url'],['img','Image URL','url']],h,o=>{id?Object.assign(h,o):S.hobbies.push({id:uid(),...o});save()},id&&(()=>{S.hobbies=S.hobbies.filter(x=>x.id!==id);save()}))}
+function evForm(id,pre={}){const e=id?S.events.find(x=>x.id===id):{kind:'work',remind:'None',date:TD(),...pre};modal(id?'Edit event':'New event',[['title','Title','text'],['date','Date','date'],['time','Time','time'],['kind','Type','select',['work','personal']],['remind','Reminder','select',['None','Same day','1 day before']],['notes','Notes','area']],e,o=>{id?Object.assign(e,o):S.events.push({id:uid(),...o});save()},id&&(()=>{S.events=S.events.filter(x=>x.id!==id);save()}))}
+function items(d){return[...(cal.f==='personal'?[]:S.tasks.filter(t=>t.due===d).map(t=>`<span class="ev dl ${t.status==='Completed'?'done':''}" onclick="event.stopPropagation();taskForm('${t.id}')">📌 ${esc(t.title)}</span>`)),...S.events.filter(e=>e.date===d&&(!cal.f||e.kind===cal.f)).sort((a,b)=>(a.time||'')>(b.time||'')?1:-1).map(e=>`<span class="ev ${e.kind}" onclick="event.stopPropagation();evForm('${e.id}')">${e.time||''} ${esc(e.title)}</span>`)].join('')}
+function calendar(){cal.d=cal.d||TD();const d=new Date(cal.d+'T00:00'),t=TD();let body,title;
+if(cal.m==='month'){title=d.toLocaleDateString('en',{month:'long',year:'numeric'});const f=ymd(new Date(d.getFullYear(),d.getMonth(),1)),s=mon(f),n=Math.ceil(((new Date(d.getFullYear(),d.getMonth()+1,0).getDate())+((new Date(f+'T00:00').getDay()+6)%7))/7)*7;body=`<div class="wrap"><div class="mg">${['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(x=>`<b>${x}</b>`).join('')}${[...Array(n).keys()].map(i=>{const x=addD(s,i);return `<div class="cell ${x===t?'today':''} ${x.slice(0,7)!==cal.d.slice(0,7)?'off':''}" onclick="evForm(null,{date:'${x}'})"><b>${+x.slice(8)}</b>${items(x)}</div>`}).join('')}</div></div>`}
+else{const ds=cal.m==='week'?week(cal.d):[cal.d];title=cal.m==='week'?'Week of '+ds[0]:d.toLocaleDateString('en',{weekday:'long',day:'numeric',month:'long'});body=ds.map(x=>`<div class="card ${x===t?'c2':''}" onclick="evForm(null,{date:'${x}'})"><b>${new Date(x+'T00:00').toLocaleDateString('en',{weekday:'short',day:'numeric',month:'short'})}</b>${items(x)||'<br><small>nothing planned — tap to add</small>'}</div>`).join('')}
+return `<h2>CALENDAR 🗓️</h2><div class="card c3"><div class="row"><button class="btn sm" onclick="nav2(-1)">◀</button><b class="f">${title}</b><button class="btn sm" onclick="nav2(1)">▶</button><button class="btn sm" onclick="cal.d=TD();render()">Today</button></div><div class="row">${['day','week','month'].map(m=>`<button class="btn sm ${cal.m===m?'on':''}" onclick="cal.m='${m}';render()">${m}</button>`).join('')}${[['','Both'],['work','Work'],['personal','Personal']].map(([v,l])=>`<button class="btn sm ${cal.f===v?'on':''}" onclick="cal.f='${v}';render()">${l}</button>`).join('')}<button class="btn sm" onclick="evForm()">＋ Event</button></div></div>${body}`}
+function nav2(n){const d=new Date(cal.d+'T00:00');if(cal.m==='month')d.setMonth(d.getMonth()+n,1);else d.setDate(d.getDate()+n*(cal.m==='week'?7:1));cal.d=ymd(d);render()}
+/* focus */
+const T={left:1500,run:false,iv:null,msg:'Ready when you are 🌼'},fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+function logMin(m){const d=S.daily[TD()]=S.daily[TD()]||{};d.min=(d.min||0)+m;d.sess=(d.sess||0)+1;save()}
+function draw(){const e=$('#tm');if(e)e.textContent=fmt(T.left);$('#tmsg')&&($('#tmsg').textContent=T.msg);$('#tgo')&&($('#tgo').textContent=T.run?'Pause':'Start')}
+function go(){if(T.run){clearInterval(T.iv);T.run=false;T.msg='Paused — no guilt 💛'}else{T.run=true;T.msg='You’ve got this ☀️';T.iv=setInterval(()=>{T.left--;if(T.left<=0){clearInterval(T.iv);T.run=false;T.left=1500;logMin(25);T.msg='Session complete! Take a 5-minute break 🌼'}draw()},1000)}draw()}
+function rst(){clearInterval(T.iv);T.run=false;T.left=1500;T.msg='Fresh start 🌼';draw()}
+function split(){const t=gt($('#bt').value);if(!t)return;$('#bs').value.split('\n').map(x=>x.trim()).filter(Boolean).forEach(x=>(t.subs=t.subs||[]).push({t:x,d:false}));save();render()}
+function addNote(){const v=$('#dnt').value.trim();if(v){S.notes.unshift({id:uid(),t:v});save();render()}}
+function addJ(){const v=$('#jt').value.trim();if(v){S.journal.unshift({id:uid(),d:TD(),t:v});save();render()}}
+const rm=(k,id)=>{S[k]=S[k].filter(x=>x.id!==id);save();render()};
+function focus(){const d=S.daily[TD()]||{};return `<h2>FOCUS ZONE 🎯</h2><div class="g"><div class="card c2"><h3>25-minute timer</h3><div class="big" id="tm">${fmt(T.left)}</div><p style="text-align:center"><b id="tmsg">${T.msg}</b></p><div class="row" style="justify-content:center"><button class="btn" id="tgo" onclick="go()">${T.run?'Pause':'Start'}</button><button class="btn ghost" onclick="rst()">Reset</button></div><p style="text-align:center">Today: <b>${d.sess||0}</b> sessions · <b>${d.min||0}</b> min</p></div>
+<div class="card c3"><h3>🪓 Break it into steps</h3>${S.tasks.length?`<select id="bt" style="width:100%">${S.tasks.filter(x=>x.status!=='Completed').map(x=>`<option value="${x.id}">${esc(x.title)}</option>`).join('')}</select><textarea id="bs" rows="4" style="width:100%;margin-top:6px" placeholder="One small step per line, e.g.&#10;open the file&#10;write one paragraph"></textarea><button class="btn" onclick="split()">Split into steps</button>`:'<p>Add a task first.</p>'}</div>
+<div class="card c1"><h3>🦋 Distraction parking lot</h3><div class="row"><input id="dnt" placeholder="shiny thought…" style="flex:1" onkeydown="if(event.key==='Enter')addNote()"><button class="btn sm" onclick="addNote()">Park it</button></div>${S.notes.map(n=>`<div class="tr"><span>${esc(n.t)}</span><button class="btn sm" onclick="rm('notes','${n.id}')">×</button></div>`).join('')}<small>Park it, then get back to it later.</small></div>
+<div class="card c4"><h3>📓 Journal</h3><textarea id="jt" rows="3" style="width:100%" placeholder="How are you feeling? Any wins?"></textarea><button class="btn" onclick="addJ()">Save entry</button>${S.journal.map(j=>`<div class="tr"><span><small>${j.d}</small><br>${esc(j.t)}</span><button class="btn sm" onclick="rm('journal','${j.id}')">×</button></div>`).join('')}</div></div>`}
+const V={home,work,life,calendar,focus},N=[['home','☀️ Home'],['work','🎓 Work'],['life','🌻 Life'],['calendar','🗓️ Calendar'],['focus','🎯 Focus']];
+function render(){if(!V[view])view='home';$('#app').innerHTML=V[view]();$('#nav').innerHTML=N.map(([k,l])=>`<button class="btn ${view===k?'on':''}" onclick="view='${k}';location.hash=view;render();scrollTo(0,0)">${l}</button>`).join('')}
+render();
+</script></body></html>
